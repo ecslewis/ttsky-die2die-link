@@ -388,3 +388,9 @@ C {lab_pin.sym} 400 640 0 0 {name=p31 sig_type=std_logic lab=qout}
 C {lab_pin.sym} 470 450 0 0 {name=p32 sig_type=std_logic lab=qout}
 C {lab_pin.sym} 40 480 0 0 {name=p33 sig_type=std_logic lab=qout}
 C {lab_pin.sym} 440 480 0 0 {name=p34 sig_type=std_logic lab=qb}
+C {ipin.sym} 780 370 0 1 {name=p35 lab=xxx}
+C {iopin.sym} 780 400 0 0 {name=p36 lab=xxx}
+C {opin.sym} 780 450 0 0 {name=p37 lab=xxx}
+C {ipin.sym} 780 350 0 1 {name=p38 lab=xxx}
+C {ipin.sym} 780 330 0 1 {name=p39 lab=xxx}
+C {iopin.sym} 780 420 0 0 {name=p40 lab=xxx}
