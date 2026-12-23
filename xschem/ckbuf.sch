@@ -1,8 +1,9 @@
-v {xschem version=3.4.4 file_version=1.2}
+v {xschem version=3.4.8RC file_version=1.3}
 G {}
 K {}
 V {}
 S {}
+F {}
 E {}
 C {sky130_fd_pr/pfet_01v8.sym} 0 0 0 0 {name=M1
 L=0.15
@@ -124,8 +125,8 @@ C {lab_pin.sym} 460 670 0 1 {name=l37 sig_type=std_logic lab=clkb}
 C {lab_pin.sym} 420 700 0 0 {name=l38 sig_type=std_logic lab=b2}
 C {lab_pin.sym} 460 730 0 1 {name=l39 sig_type=std_logic lab=vss}
 C {lab_pin.sym} 460 700 0 1 {name=l40 sig_type=std_logic lab=vss}
-C {ipin.sym} -500 -600 0 0 {name=pin_ckd lab=ckd}
-C {opin.sym} -500 -560 0 0 {name=pin_clk lab=clk}
-C {opin.sym} -500 -520 0 0 {name=pin_clkb lab=clkb}
-C {iopin.sym} -500 -480 0 0 {name=pin_vdd lab=vdd}
-C {iopin.sym} -500 -440 0 0 {name=pin_vss lab=vss}
+C {ipin.sym} -210 220 0 0 {name=pin_ckd lab=ckd}
+C {opin.sym} -210 260 0 0 {name=pin_clk lab=clk}
+C {opin.sym} -210 300 0 0 {name=pin_clkb lab=clkb}
+C {iopin.sym} -210 340 0 0 {name=pin_vdd lab=vdd}
+C {iopin.sym} -210 380 0 0 {name=pin_vss lab=vss}
